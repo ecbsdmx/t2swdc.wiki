@@ -1,0 +1,4 @@
+The project follows the Git branching strategy documented by [Vincent Driessen](http://nvie.com/posts/a-successful-git-branching-model/). For example, this means that we create `feature` branches from the `develop` branch. And it is only once we have enough features ready that the code will be committed back to the `master` branch.
+
+In addition, the project uses [semantic-release-cli](https://github.com/semantic-release/semantic-release), in combination with [commitizen](https://commitizen.github.io/cz-cli/), to automate the release process. Therefore, make sure you run `npm run commit` instead of `git commit` when committing to the Git repository, and make sure to follow the [conventions adopted for the project](https://github.com/angular/angular.js/blob/master/CONTRIBUTING.md#-git-commit-guidelines).
+
